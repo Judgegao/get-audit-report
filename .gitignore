@@ -1,0 +1,7 @@
+.venv/
+logs/
+certora-report/
+openzepplin-report/
+code4rena-report/
+__pycache__/
+metadata/
